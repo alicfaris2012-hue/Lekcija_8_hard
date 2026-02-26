@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>Interactive Data Visualization</title>
+    </head>
+<body>
+
+    <nav>
+        <ul>
+            <li><a href="#home">Home</a></li>
+            <li><a href="#data">Data Visualization</a></li>
+            <li><a href="#contact">Contact</a></li>
+        </ul>
+    </nav>
+
+<main>
+
+  <section id="home">
+    <h1>Welcome to My Data Page</h1>
+    <p>This page uses a single HTML document to showcase sophisticated SVG graphics and navigation.</p>
+  </section>
+
+  <section id="data">
+    <h2>Data Visualization</h2>
+    <svg width="500" height="300">
+
+    <desc>Chart showing monthly visitors.</desc>
+   <line x1="50" y1="250" x2="450" y2="250" stroke="black" />
+   <line x1="50" y1="50" x2="50" y2="250" stroke="black" />
+   <rect x="80" y="150" width="50" height="100" fill="steelblue" />
+   <rect x="160" y="120" width="50" height="130" fill="steelblue" />
+   <rect x="240" y="100" width="50" height="150" fill="steelblue" />
+   <rect x="320" y="170" width="50" height="80" fill="steelblue" />
+   <text x="90" y="270">Jan</text>
+   <text x="170" y="270">Feb</text>
+   <text x="250" y="270">Mar</text>
+   <text x="330" y="270">Apr</text>
+
+    </svg>
+  </section>
+
+
+  <section id="contact">
+    <h2>Contact</h2>
+
+   <form>
+
+    <label for="name">Name:</label><br>
+    <input type="text" id="name" name="name" required><br><br>
+    <label for="email">Email:</label><br>
+    <input type="email" id="email" name="email" required><br><br>
+    <label for="message">Message:</label><br>
+    <textarea id="message" name="message" required></textarea><br><br>
+    <input type="submit" value="Send Message">
+
+   </form>
+  </section>
+
+</main>
+
+</body>
+</html>
